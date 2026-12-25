@@ -5,7 +5,7 @@ import getOptionalPositionalArgument from "../utils/getOptionalPositionalArgumen
 
 /**
  * Get the commits for a specific path between from and to
- * @param projectPath only consider tag that has this prefix. Will return the last tag of the current branch by default.
+ * @param projectPath only consider commits that touch this path. Considers all commits by default.
  * @param from initial commit to consider
  * @param to last commit to consider, defaults to HEAD
  * @return an array containing the commits and the process that was spawned

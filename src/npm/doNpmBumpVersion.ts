@@ -11,8 +11,8 @@ interface Options {
   /**
    * Define how to update the other packages of the workspace:
    *  * `NoUpdate`: Do not update the other packages of the workspaces
-   *  * `UpdateWithCarret`: Update the other packages of the workspaces, with a loose specifier matching the inputed version
-   *  * `UpdateExact`: Update the other packages of the workspaces, with the inputed version (strict).
+   *  * `UpdateWithCarret`: Update the other packages of the workspaces, with a loose specifier matching the inputted version
+   *  * `UpdateExact`: Update the other packages of the workspaces, with the inputted version (strict).
    *
    * @default {'NoUpdate'}
    */
